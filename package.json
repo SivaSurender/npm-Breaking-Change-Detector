@@ -1,0 +1,24 @@
+{
+  "name": "upgrade-lens",
+  "version": "0.1.0",
+  "description": "Preview npm upgrade regressions against your TypeScript or JavaScript source",
+  "type": "module",
+  "bin": {
+    "upgrade-lens": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "analyze.js"
+  ],
+  "engines": {
+    "node": ">=22.14"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js zod 3.25.76 4.1.12 --project demo"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
